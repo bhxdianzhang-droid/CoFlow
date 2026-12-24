@@ -1,0 +1,135 @@
+[
+  {
+    "key": "coflow",
+    "variant": "CoFlow (Full)",
+    "math_avg": 32.29,
+    "delta_vs_coflow": 0.0,
+    "tasks": {
+      "aime24": 13.33,
+      "amc23": 32.5,
+      "math500": 72.8,
+      "minerva": 20.0,
+      "olympiadbench": 22.8
+    },
+    "conflict": 0.0563,
+    "coherence": 0.7135,
+    "rotation": 0.3365,
+    "diversity": 0.0493,
+    "loss_variance": 0.00345,
+    "step_oscillation_var": 0.00631
+  },
+  {
+    "key": "ablation_no_medoid",
+    "variant": "w/o Flow Medoids",
+    "math_avg": 31.19,
+    "delta_vs_coflow": -1.1,
+    "tasks": {
+      "aime24": 16.67,
+      "amc23": 42.5,
+      "math500": 65.6,
+      "minerva": 12.8,
+      "olympiadbench": 18.4
+    },
+    "conflict": 0.0576,
+    "coherence": 0.6166,
+    "rotation": 0.4224,
+    "diversity": 0.0575,
+    "loss_variance": 0.00327,
+    "step_oscillation_var": 0.00244
+  },
+  {
+    "key": "ablation_no_cone",
+    "variant": "w/o Cone-Compatible Selection",
+    "math_avg": 30.42,
+    "delta_vs_coflow": -1.87,
+    "tasks": {
+      "aime24": 10.0,
+      "amc23": 42.5,
+      "math500": 66.0,
+      "minerva": 10.8,
+      "olympiadbench": 22.8
+    },
+    "conflict": 0.4923,
+    "coherence": 0.2489,
+    "rotation": 0.692,
+    "diversity": 0.0569,
+    "loss_variance": 0.00057,
+    "step_oscillation_var": 0.00081
+  },
+  {
+    "key": "ablation_no_schedule",
+    "variant": "w/o Smooth Scheduling",
+    "math_avg": 29.56,
+    "delta_vs_coflow": -2.73,
+    "tasks": {
+      "aime24": 10.0,
+      "amc23": 35.0,
+      "math500": 65.2,
+      "minerva": 12.4,
+      "olympiadbench": 25.2
+    },
+    "conflict": 0.0541,
+    "coherence": 0.699,
+    "rotation": 0.8882,
+    "diversity": 0.0642,
+    "loss_variance": 0.00738,
+    "step_oscillation_var": 0.01799
+  },
+  {
+    "key": "ablation_no_band",
+    "variant": "w/o Learnable-Band Filter",
+    "math_avg": 28.82,
+    "delta_vs_coflow": -3.47,
+    "tasks": {
+      "aime24": 10.0,
+      "amc23": 32.5,
+      "math500": 61.2,
+      "minerva": 14.4,
+      "olympiadbench": 26.0
+    },
+    "conflict": 0.03,
+    "coherence": 0.6943,
+    "rotation": 0.3841,
+    "diversity": 0.0647,
+    "loss_variance": 0.02681,
+    "step_oscillation_var": 0.0159
+  },
+  {
+    "key": "ablation_no_spectral",
+    "variant": "w/o Spectral Denoising",
+    "math_avg": 28.23,
+    "delta_vs_coflow": -4.06,
+    "tasks": {
+      "aime24": 3.33,
+      "amc23": 35.0,
+      "math500": 63.2,
+      "minerva": 13.2,
+      "olympiadbench": 26.4
+    },
+    "conflict": 0.1841,
+    "coherence": 0.5773,
+    "rotation": 0.4513,
+    "diversity": 0.0616,
+    "loss_variance": 0.00433,
+    "step_oscillation_var": 0.00342
+  },
+  {
+    "key": "ablation_no_denoise_stabilize",
+    "variant": "w/o Denoising & Stabilization",
+    "math_avg": 27.03,
+    "delta_vs_coflow": -5.26,
+    "tasks": {
+      "aime24": 3.33,
+      "amc23": 35.0,
+      "math500": 62.0,
+      "minerva": 12.0,
+      "olympiadbench": 22.8
+    },
+    "conflict": 0.2132,
+    "coherence": 0.4439,
+    "rotation": 0.4902,
+    "diversity": 0.0614,
+    "loss_variance": 0.00671,
+    "step_oscillation_var": 0.0045
+  }
+]

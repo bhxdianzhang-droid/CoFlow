@@ -1,0 +1,112 @@
+{
+  "domains": {
+    "math": {
+      "dataset": "HuggingFaceH4/MATH-500",
+      "config": "default",
+      "split": "test",
+      "license": "MIT",
+      "homepage": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500",
+      "num_rows_total": 500,
+      "loaded_rows": 20,
+      "offset": 0,
+      "stride": 1,
+      "loader": "hf_datasets_server_api",
+      "file": "math_sample.jsonl",
+      "source_index_min": 0,
+      "source_index_max": 19,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "general": {
+      "dataset": "tatsu-lab/alpaca",
+      "config": "default",
+      "split": "train",
+      "license": "CC-BY-NC-4.0",
+      "homepage": "https://huggingface.co/datasets/tatsu-lab/alpaca",
+      "num_rows_total": 52002,
+      "loaded_rows": 20,
+      "offset": 0,
+      "stride": 1,
+      "loader": "hf_datasets_server_api",
+      "file": "general_sample.jsonl",
+      "source_index_min": 0,
+      "source_index_max": 19,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "medical": {
+      "dataset": "openlifescienceai/medmcqa",
+      "config": "default",
+      "split": "validation",
+      "license": "MIT",
+      "homepage": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
+      "num_rows_total": 4183,
+      "loaded_rows": 20,
+      "offset": 0,
+      "stride": 1,
+      "loader": "hf_datasets_server_api",
+      "file": "medical_sample.jsonl",
+      "source_index_min": 0,
+      "source_index_max": 19,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "code": {
+      "dataset": "openai/openai_humaneval",
+      "config": "openai_humaneval",
+      "split": "test",
+      "license": "MIT",
+      "homepage": "https://huggingface.co/datasets/openai/openai_humaneval",
+      "num_rows_total": 164,
+      "loaded_rows": 20,
+      "offset": 0,
+      "stride": 1,
+      "loader": "hf_datasets_server_api",
+      "file": "code_sample.jsonl",
+      "source_index_min": 0,
+      "source_index_max": 19,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "domain": "general",
+  "pool_size": 10000,
+  "selection_ratio": [
+    {
+      "ratio_pct": 1.0,
+      "selected": 100,
+      "conflict": 0.199,
+      "coherence": 0.6343,
+      "rotation": 0.452,
+      "diversity": 0.0705
+    },
+    {
+      "ratio_pct": 2.0,
+      "selected": 200,
+      "conflict": 0.0686,
+      "coherence": 0.7117,
+      "rotation": 0.3467,
+      "diversity": 0.0663
+    },
+    {
+      "ratio_pct": 4.1,
+      "selected": 410,
+      "conflict": 0.0244,
+      "coherence": 0.7216,
+      "rotation": 0.2989,
+      "diversity": 0.0637
+    },
+    {
+      "ratio_pct": 10.0,
+      "selected": 1000,
+      "conflict": 0.0091,
+      "coherence": 0.7186,
+      "rotation": 0.1692,
+      "diversity": 0.0625
+    },
+    {
+      "ratio_pct": 20.0,
+      "selected": 2000,
+      "conflict": 0.0075,
+      "coherence": 0.7026,
+      "rotation": 0.1166,
+      "diversity": 0.0603
+    }
+  ],
+  "sketch_dim": [
+    {
+      "r": 128,
+      "storage_mb": 5.1,
+      "conflict": 0.032,
+      "coherence": 0.5809,
+      "rotation": 0.3797,
+      "diversity": 0.0665
+    },
+    {
+      "r": 256,
+      "storage_mb": 10.2,
+      "conflict": 0.038,
+      "coherence": 0.626,
+      "rotation": 0.3398,
+      "diversity": 0.0619
+    },
+    {
+      "r": 512,
+      "storage_mb": 20.5,
+      "conflict": 0.0358,
+      "coherence": 0.668,
+      "rotation": 0.3199,
+      "diversity": 0.0636
+    },
+    {
+      "r": 1024,
+      "storage_mb": 41.0,
+      "conflict": 0.0236,
+      "coherence": 0.7135,
+      "rotation": 0.2857,
+      "diversity": 0.0658
+    }
+  ],
+  "rho_band": [
+    {
+      "rho": 0.0,
+      "retained": 10000,
+      "conflict": 0.0269,
+      "coherence": 0.7326,
+      "diversity": 0.074
+    },
+    {
+      "rho": 0.05,
+      "retained": 9000,
+      "conflict": 0.047,
+      "coherence": 0.6968,
+      "diversity": 0.066
+    },
+    {
+      "rho": 0.1,
+      "retained": 8000,
+      "conflict": 0.0244,
+      "coherence": 0.7216,
+      "diversity": 0.0637
+    },
+    {
+      "rho": 0.2,
+      "retained": 6000,
+      "conflict": 0.0227,
+      "coherence": 0.7076,
+      "diversity": 0.0631
+    },
+    {
+      "rho": 0.3,
+      "retained": 4000,
+      "conflict": 0.0133,
+      "coherence": 0.6938,
+      "diversity": 0.0618
+    }
+  ],
+  "cone_count": [
+    {
+      "target_cones": 6,
+      "n_cones": 18,
+      "tau_used": 0.157,
+      "conflict": 0.0244,
+      "coherence": 0.7216,
+      "diversity": 0.0637
+    },
+    {
+      "target_cones": 10,
+      "n_cones": 18,
+      "tau_used": 0.157,
+      "conflict": 0.0244,
+      "coherence": 0.7216,
+      "diversity": 0.0637
+    },
+    {
+      "target_cones": 14,
+      "n_cones": 18,
+      "tau_used": 0.157,
+      "conflict": 0.0244,
+      "coherence": 0.7216,
+      "diversity": 0.0637
+    },
+    {
+      "target_cones": 20,
+      "n_cones": 24,
+      "tau_used": 0.196,
+      "conflict": 0.026,
+      "coherence": 0.7231,
+      "diversity": 0.0632
+    },
+    {
+      "target_cones": 28,
+      "n_cones": 32,
+      "tau_used": 0.238,
+      "conflict": 0.0584,
+      "coherence": 0.7098,
+      "diversity": 0.0635
+    }
+  ],
+  "rotation_lambda": [
+    {
+      "lambda": 0.25,
+      "rotation": 0.2989,
+      "segments": 15,
+      "conflict": 0.0244
+    },
+    {
+      "lambda": 0.3,
+      "rotation": 0.2989,
+      "segments": 14,
+      "conflict": 0.0244
+    },
+    {
+      "lambda": 0.4,
+      "rotation": 0.2989,
+      "segments": 7,
+      "conflict": 0.0244
+    },
+    {
+      "lambda": 0.5,
+      "rotation": 0.2989,
+      "segments": 5,
+      "conflict": 0.0244
+    },
+    {
+      "lambda": 0.65,
+      "rotation": 0.3021,
+      "segments": 4,
+      "conflict": 0.0244
+    },
+    {
+      "lambda": 2.0,
+      "rotation": 0.2653,
+      "segments": 1,
+      "conflict": 0.0244
+    }
+  ],
+  "sample_decisions": [
+    {
+      "tag": "S1",
+      "idx": 105,
+      "nll": 1.44,
+      "alignment": 0.78,
+      "decision": "selected (medoid rank 1)",
+      "snippet": "Describe two theories of how the universe began."
+    },
+    {
+      "tag": "S2",
+      "idx": 9861,
+      "nll": 1.46,
+      "alignment": 0.79,
+      "decision": "selected (medoid rank 2)",
+      "snippet": "Outline the main characters of the Harry Potter series."
+    },
+    {
+      "tag": "S3",
+      "idx": 2885,
+      "nll": 1.47,
+      "alignment": 0.9,
+      "decision": "selected (medoid rank 3)",
+      "snippet": "Analyze the given article and explain the argument the author is making  A recent study has found that most pe"
+    },
+    {
+      "tag": "R1",
+      "idx": 5785,
+      "nll": 23.43,
+      "alignment": 0.56,
+      "decision": "removed by band (above q0.9)",
+      "snippet": "Categorize this utterance in one of the following categories: 1) making changes to orders; 2) making inquiries"
+    },
+    {
+      "tag": "R2",
+      "idx": 6557,
+      "nll": 0.07,
+      "alignment": 0.4,
+      "decision": "removed by band (below q0.1)",
+      "snippet": "Create an HTML code to generate a table with 5 columns and 7 rows."
+    }
+  ]
+}

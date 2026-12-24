@@ -1,0 +1,67 @@
+{
+  "full": {
+    "alpacaeval_wr": 38.5,
+    "arena_wr": 30.0,
+    "general_avg": 34.25
+  },
+  "random": {
+    "alpacaeval_wr": 41.33,
+    "arena_wr": 32.67,
+    "general_avg": 37.0
+  },
+  "ppl_mid": {
+    "alpacaeval_wr": 41.0,
+    "arena_wr": 29.33,
+    "general_avg": 35.16
+  },
+  "entropy_min": {
+    "alpacaeval_wr": 42.5,
+    "arena_wr": 37.33,
+    "general_avg": 39.91
+  },
+  "length_max": {
+    "alpacaeval_wr": 43.0,
+    "arena_wr": 30.0,
+    "general_avg": 36.5
+  },
+  "ifd": {
+    "alpacaeval_wr": 44.0,
+    "arena_wr": 30.33,
+    "general_avg": 37.16
+  },
+  "superfiltering": {
+    "alpacaeval_wr": 46.5,
+    "arena_wr": 31.67,
+    "general_avg": 39.09
+  },
+  "instructdiff": {
+    "alpacaeval_wr": 44.67,
+    "arena_wr": 33.67,
+    "general_avg": 39.17
+  },
+  "less": {
+    "alpacaeval_wr": 41.0,
+    "arena_wr": 36.0,
+    "general_avg": 38.5
+  },
+  "grad_influence": {
+    "alpacaeval_wr": 44.0,
+    "arena_wr": 30.0,
+    "general_avg": 37.0
+  },
+  "coflow": {
+    "alpacaeval_wr": 41.17,
+    "arena_wr": 41.67,
+    "general_avg": 41.42
+  },
+  "random_4p1_refined": {
+    "alpacaeval_wr": 86.5,
+    "arena_wr": 73.67,
+    "general_avg": 80.09
+  },
+  "coflow_plus": {
+    "alpacaeval_wr": 83.17,
+    "arena_wr": 79.0,
+    "general_avg": 81.09
+  }
+}

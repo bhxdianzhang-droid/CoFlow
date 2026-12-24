@@ -1,0 +1,20 @@
+{
+  "compatible": {
+    "n": 128,
+    "mean_cos_ref_b": 0.3313,
+    "opposing_ref_b": 0,
+    "within_conflict": 0.062
+  },
+  "high_score": {
+    "n": 128,
+    "mean_cos_ref_b": 0.0655,
+    "opposing_ref_b": 48,
+    "within_conflict": 0.4561
+  },
+  "conflicting": {
+    "n": 118,
+    "mean_cos_ref_b": -0.0948,
+    "opposing_ref_b": 107,
+    "within_conflict": 0.3242
+  }
+}

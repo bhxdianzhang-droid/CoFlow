@@ -1,0 +1,24 @@
+domain: general
+model: meta-llama/Meta-Llama-3-8B
+method: coflow
+seed: 13
+selection:
+  ratio: 0.041
+  budget: 410
+  rho: 0.10
+  tau: 0.10
+  lam: 0.40
+  target_cones: 14
+  batch_size: 16
+training:
+  finetune_mode: lora
+  loss_mode: kl_anchored
+  epochs: 3
+  lr: 1.0e-4
+  lora_rank: 32
+  lora_alpha: 64.0
+  kl_weight: 0.05
+  dynamic_gamma: 0.30
+eval_tasks:
+  - alpacaeval
+  - arena

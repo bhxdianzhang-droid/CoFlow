@@ -1,0 +1,20 @@
+services:
+  coflow:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: coflow:latest
+    env_file:
+      - .env
+    volumes:
+      - ./data:/workspace/data
+      - ./results:/workspace/results
+      - ./work:/workspace/work
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    command: ["--help"]

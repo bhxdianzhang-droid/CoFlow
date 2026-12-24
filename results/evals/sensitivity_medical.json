@@ -1,0 +1,239 @@
+{
+  "domain": "medical",
+  "pool_size": 10000,
+  "selection_ratio": [
+    {
+      "ratio_pct": 1.0,
+      "selected": 100,
+      "conflict": 0.1706,
+      "coherence": 0.7741,
+      "rotation": 0.5011,
+      "diversity": 0.0271
+    },
+    {
+      "ratio_pct": 2.0,
+      "selected": 200,
+      "conflict": 0.0299,
+      "coherence": 0.9111,
+      "rotation": 0.3522,
+      "diversity": 0.0261
+    },
+    {
+      "ratio_pct": 4.1,
+      "selected": 410,
+      "conflict": 0.0325,
+      "coherence": 0.908,
+      "rotation": 0.1987,
+      "diversity": 0.026
+    },
+    {
+      "ratio_pct": 10.0,
+      "selected": 1000,
+      "conflict": 0.0,
+      "coherence": 0.9317,
+      "rotation": 0.0823,
+      "diversity": 0.0262
+    },
+    {
+      "ratio_pct": 20.0,
+      "selected": 2000,
+      "conflict": 0.0012,
+      "coherence": 0.9242,
+      "rotation": 0.0385,
+      "diversity": 0.0263
+    }
+  ],
+  "sketch_dim": [
+    {
+      "r": 128,
+      "storage_mb": 5.1,
+      "conflict": 0.0271,
+      "coherence": 0.8806,
+      "rotation": 0.223,
+      "diversity": 0.0255
+    },
+    {
+      "r": 256,
+      "storage_mb": 10.2,
+      "conflict": 0.0298,
+      "coherence": 0.8951,
+      "rotation": 0.1994,
+      "diversity": 0.0251
+    },
+    {
+      "r": 512,
+      "storage_mb": 20.5,
+      "conflict": 0.0228,
+      "coherence": 0.9098,
+      "rotation": 0.2023,
+      "diversity": 0.0259
+    },
+    {
+      "r": 1024,
+      "storage_mb": 41.0,
+      "conflict": 0.0567,
+      "coherence": 0.8922,
+      "rotation": 0.1943,
+      "diversity": 0.0258
+    }
+  ],
+  "rho_band": [
+    {
+      "rho": 0.0,
+      "retained": 10000,
+      "conflict": 0.0291,
+      "coherence": 0.9022,
+      "diversity": 0.0247
+    },
+    {
+      "rho": 0.05,
+      "retained": 9000,
+      "conflict": 0.0322,
+      "coherence": 0.9125,
+      "diversity": 0.025
+    },
+    {
+      "rho": 0.1,
+      "retained": 8000,
+      "conflict": 0.0325,
+      "coherence": 0.908,
+      "diversity": 0.026
+    },
+    {
+      "rho": 0.2,
+      "retained": 6000,
+      "conflict": 0.0175,
+      "coherence": 0.9201,
+      "diversity": 0.0251
+    },
+    {
+      "rho": 0.3,
+      "retained": 4000,
+      "conflict": 0.0119,
+      "coherence": 0.9126,
+      "diversity": 0.0261
+    }
+  ],
+  "cone_count": [
+    {
+      "target_cones": 6,
+      "n_cones": 6,
+      "tau_used": 0.24,
+      "conflict": 0.0,
+      "coherence": 0.9196,
+      "diversity": 0.0251
+    },
+    {
+      "target_cones": 10,
+      "n_cones": 10,
+      "tau_used": 0.501,
+      "conflict": 0.0063,
+      "coherence": 0.921,
+      "diversity": 0.0257
+    },
+    {
+      "target_cones": 14,
+      "n_cones": 14,
+      "tau_used": 0.576,
+      "conflict": 0.0325,
+      "coherence": 0.908,
+      "diversity": 0.026
+    },
+    {
+      "target_cones": 20,
+      "n_cones": 22,
+      "tau_used": 0.655,
+      "conflict": 0.0162,
+      "coherence": 0.9149,
+      "diversity": 0.0249
+    },
+    {
+      "target_cones": 28,
+      "n_cones": 29,
+      "tau_used": 0.722,
+      "conflict": 0.0339,
+      "coherence": 0.9063,
+      "diversity": 0.0256
+    }
+  ],
+  "rotation_lambda": [
+    {
+      "lambda": 0.25,
+      "rotation": 0.1996,
+      "segments": 11,
+      "conflict": 0.0325
+    },
+    {
+      "lambda": 0.3,
+      "rotation": 0.1987,
+      "segments": 9,
+      "conflict": 0.0325
+    },
+    {
+      "lambda": 0.4,
+      "rotation": 0.1987,
+      "segments": 7,
+      "conflict": 0.0325
+    },
+    {
+      "lambda": 0.5,
+      "rotation": 0.1985,
+      "segments": 4,
+      "conflict": 0.0325
+    },
+    {
+      "lambda": 0.65,
+      "rotation": 0.1908,
+      "segments": 2,
+      "conflict": 0.0325
+    },
+    {
+      "lambda": 2.0,
+      "rotation": 0.1903,
+      "segments": 1,
+      "conflict": 0.0325
+    }
+  ],
+  "sample_decisions": [
+    {
+      "tag": "S1",
+      "idx": 2222,
+      "nll": 1.99,
+      "alignment": 0.97,
+      "decision": "selected (medoid rank 1)",
+      "snippet": "Ankylosing spondylitis in associated with: A. HLA-B27 B. HLA-B47 C. HLA-DW4/DR4 D. HLA-DR3"
+    },
+    {
+      "tag": "S2",
+      "idx": 9471,
+      "nll": 2.02,
+      "alignment": 0.95,
+      "decision": "selected (medoid rank 2)",
+      "snippet": "Genes MOST closely associated with familial cases of ovarian cancer are: A. BRCA1 B. WT1 C. NF2 D. VHL"
+    },
+    {
+      "tag": "S3",
+      "idx": 1679,
+      "nll": 2.09,
+      "alignment": 0.97,
+      "decision": "selected (medoid rank 3)",
+      "snippet": "Fatal familial insomnia is associated with - A. Prion disease B. Degenerative disease C. Neoplastic disease D."
+    },
+    {
+      "tag": "R1",
+      "idx": 6249,
+      "nll": 3.86,
+      "alignment": 0.64,
+      "decision": "removed by band (above q0.9)",
+      "snippet": "Earliest sign seen in Acoustic neuroma is A. Facial weakness B. Unilateral deafness C. Reduced corneal reflex "
+    },
+    {
+      "tag": "R2",
+      "idx": 80,
+      "nll": 1.23,
+      "alignment": 0.85,
+      "decision": "removed by band (below q0.1)",
+      "snippet": "A 29-year-old non smoker man presents with  sneezing, post-nasal drip, eye watering, and a itch of his posteri"
+    }
+  ]
+}

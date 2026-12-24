@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coflow"
+version = "1.0.0"
+description = "CoFlow: Stabilizing LLM Instruction Tuning via Gradient Flow Compatible Data Selection"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.2",
+    "transformers>=4.44",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "sympy>=1.12",
+]
+
+[project.optional-dependencies]
+datasets = ["datasets>=2.20", "huggingface_hub>=0.24"]
+judge = ["scikit-learn>=1.4"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+coflow = "coflow.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["coflow*", "baselines*"]

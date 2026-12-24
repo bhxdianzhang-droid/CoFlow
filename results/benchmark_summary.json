@@ -1,0 +1,651 @@
+{
+  "paper_title": "CoFlow: Stabilizing LLM Instruction Tuning via Gradient Flow Compatible Data Selection",
+  "base_model_reference": {
+    "key": "base",
+    "method": "Base Model",
+    "data": "0%",
+    "math": 32.45,
+    "general": null,
+    "medical": 59.85,
+    "code": 40.06,
+    "tasks": {
+      "math": {
+        "aime24": 6.67,
+        "amc23": 40.0,
+        "math500": 70.0,
+        "minerva": 21.2,
+        "olympiadbench": 24.4
+      },
+      "medical": {
+        "medmcqa": 59.0,
+        "medqa": 60.7
+      },
+      "code": {
+        "humaneval": 55.85,
+        "multiple": 24.27
+      }
+    }
+  },
+  "main_benchmark_table1": [
+    {
+      "key": "full",
+      "method": "Full Training",
+      "data": "100%",
+      "math": 28.67,
+      "general": 34.25,
+      "medical": 60.55,
+      "code": 38.9,
+      "avg": 40.59,
+      "conflict": 0.4115,
+      "coherence": 0.3026,
+      "rotation": 0.3264,
+      "tasks": {
+        "math": {
+          "aime24": 3.33,
+          "amc23": 40.0,
+          "math500": 62.4,
+          "minerva": 15.2,
+          "olympiadbench": 22.4
+        },
+        "general": {
+          "alpacaeval_wr": 38.5,
+          "arena_wr": 30.0
+        },
+        "medical": {
+          "medmcqa": 60.5,
+          "medqa": 60.6
+        },
+        "code": {
+          "humaneval": 55.73,
+          "multiple": 22.07
+        }
+      }
+    },
+    {
+      "key": "random",
+      "method": "Random Sampling",
+      "data": "10.0%",
+      "math": 27.09,
+      "general": 37.0,
+      "medical": 60.5,
+      "code": 40.24,
+      "avg": 41.21,
+      "conflict": 0.4207,
+      "coherence": 0.341,
+      "rotation": 0.5025,
+      "tasks": {
+        "math": {
+          "aime24": 6.67,
+          "amc23": 30.0,
+          "math500": 62.8,
+          "minerva": 13.2,
+          "olympiadbench": 22.8
+        },
+        "general": {
+          "alpacaeval_wr": 41.33,
+          "arena_wr": 32.67
+        },
+        "medical": {
+          "medmcqa": 60.1,
+          "medqa": 60.9
+        },
+        "code": {
+          "humaneval": 55.85,
+          "multiple": 24.63
+        }
+      }
+    },
+    {
+      "key": "ppl_mid",
+      "method": "PPL_Mid",
+      "data": "10.0%",
+      "math": 28.13,
+      "general": 35.16,
+      "medical": 60.6,
+      "code": 40.91,
+      "avg": 41.2,
+      "conflict": 0.3614,
+      "coherence": 0.3877,
+      "rotation": 0.4206,
+      "tasks": {
+        "math": {
+          "aime24": 13.33,
+          "amc23": 32.5,
+          "math500": 60.8,
+          "minerva": 13.2,
+          "olympiadbench": 20.8
+        },
+        "general": {
+          "alpacaeval_wr": 41.0,
+          "arena_wr": 29.33
+        },
+        "medical": {
+          "medmcqa": 59.7,
+          "medqa": 61.5
+        },
+        "code": {
+          "humaneval": 59.88,
+          "multiple": 21.95
+        }
+      }
+    },
+    {
+      "key": "entropy_min",
+      "method": "Entropy_Min",
+      "data": "10.0%",
+      "math": 29.1,
+      "general": 39.91,
+      "medical": 60.95,
+      "code": 39.82,
+      "avg": 42.44,
+      "conflict": 0.3186,
+      "coherence": 0.4394,
+      "rotation": 0.4197,
+      "tasks": {
+        "math": {
+          "aime24": 10.0,
+          "amc23": 37.5,
+          "math500": 62.4,
+          "minerva": 12.4,
+          "olympiadbench": 23.2
+        },
+        "general": {
+          "alpacaeval_wr": 42.5,
+          "arena_wr": 37.33
+        },
+        "medical": {
+          "medmcqa": 60.0,
+          "medqa": 61.9
+        },
+        "code": {
+          "humaneval": 55.37,
+          "multiple": 24.27
+        }
+      }
+    },
+    {
+      "key": "length_max",
+      "method": "Length_Max",
+      "data": "10.0%",
+      "math": 27.77,
+      "general": 36.5,
+      "medical": 60.9,
+      "code": 37.98,
+      "avg": 40.79,
+      "conflict": 0.2295,
+      "coherence": 0.479,
+      "rotation": 0.2544,
+      "tasks": {
+        "math": {
+          "aime24": 3.33,
+          "amc23": 37.5,
+          "math500": 62.8,
+          "minerva": 11.6,
+          "olympiadbench": 23.6
+        },
+        "general": {
+          "alpacaeval_wr": 43.0,
+          "arena_wr": 30.0
+        },
+        "medical": {
+          "medmcqa": 60.2,
+          "medqa": 61.6
+        },
+        "code": {
+          "humaneval": 54.63,
+          "multiple": 21.34
+        }
+      }
+    },
+    {
+      "key": "ifd",
+      "method": "IFD",
+      "data": "10.0%",
+      "math": 30.1,
+      "general": 37.16,
+      "medical": 24.9,
+      "code": 41.71,
+      "avg": 33.47,
+      "conflict": 0.2676,
+      "coherence": 0.4767,
+      "rotation": 0.2346,
+      "tasks": {
+        "math": {
+          "aime24": 10.0,
+          "amc23": 42.5,
+          "math500": 60.0,
+          "minerva": 14.8,
+          "olympiadbench": 23.2
+        },
+        "general": {
+          "alpacaeval_wr": 44.0,
+          "arena_wr": 30.33
+        },
+        "medical": {
+          "medmcqa": 22.3,
+          "medqa": 27.5
+        },
+        "code": {
+          "humaneval": 58.66,
+          "multiple": 24.76
+        }
+      }
+    },
+    {
+      "key": "superfiltering",
+      "method": "Superfiltering",
+      "data": "10.0%",
+      "math": 28.55,
+      "general": 39.09,
+      "medical": 60.0,
+      "code": 42.13,
+      "avg": 42.44,
+      "conflict": 0.3097,
+      "coherence": 0.43,
+      "rotation": 0.3212,
+      "tasks": {
+        "math": {
+          "aime24": 6.67,
+          "amc23": 42.5,
+          "math500": 60.4,
+          "minerva": 12.0,
+          "olympiadbench": 21.2
+        },
+        "general": {
+          "alpacaeval_wr": 46.5,
+          "arena_wr": 31.67
+        },
+        "medical": {
+          "medmcqa": 59.2,
+          "medqa": 60.8
+        },
+        "code": {
+          "humaneval": 58.66,
+          "multiple": 25.61
+        }
+      }
+    },
+    {
+      "key": "instructdiff",
+      "method": "InstructDiff",
+      "data": "10.0%",
+      "math": 28.49,
+      "general": 39.17,
+      "medical": 60.2,
+      "code": 39.15,
+      "avg": 41.75,
+      "conflict": 0.3253,
+      "coherence": 0.4289,
+      "rotation": 0.3292,
+      "tasks": {
+        "math": {
+          "aime24": 6.67,
+          "amc23": 35.0,
+          "math500": 63.6,
+          "minerva": 13.2,
+          "olympiadbench": 24.0
+        },
+        "general": {
+          "alpacaeval_wr": 44.67,
+          "arena_wr": 33.67
+        },
+        "medical": {
+          "medmcqa": 59.1,
+          "medqa": 61.3
+        },
+        "code": {
+          "humaneval": 56.71,
+          "multiple": 21.59
+        }
+      }
+    },
+    {
+      "key": "less",
+      "method": "LESS",
+      "data": "10.0%",
+      "math": 31.14,
+      "general": 38.5,
+      "medical": 53.15,
+      "code": 38.78,
+      "avg": 40.39,
+      "conflict": 0.0258,
+      "coherence": 0.7209,
+      "rotation": 0.0786,
+      "tasks": {
+        "math": {
+          "aime24": 10.0,
+          "amc23": 42.5,
+          "math500": 62.0,
+          "minerva": 15.2,
+          "olympiadbench": 26.0
+        },
+        "general": {
+          "alpacaeval_wr": 41.0,
+          "arena_wr": 36.0
+        },
+        "medical": {
+          "medmcqa": 52.8,
+          "medqa": 53.5
+        },
+        "code": {
+          "humaneval": 55.0,
+          "multiple": 22.56
+        }
+      }
+    },
+    {
+      "key": "grad_influence",
+      "method": "Gradient Influence",
+      "data": "10.0%",
+      "math": 27.23,
+      "general": 37.0,
+      "medical": 56.55,
+      "code": 39.94,
+      "avg": 40.18,
+      "conflict": 0.1084,
+      "coherence": 0.5852,
+      "rotation": 0.1401,
+      "tasks": {
+        "math": {
+          "aime24": 3.33,
+          "amc23": 40.0,
+          "math500": 59.2,
+          "minerva": 11.6,
+          "olympiadbench": 22.0
+        },
+        "general": {
+          "alpacaeval_wr": 44.0,
+          "arena_wr": 30.0
+        },
+        "medical": {
+          "medmcqa": 55.5,
+          "medqa": 57.6
+        },
+        "code": {
+          "humaneval": 57.07,
+          "multiple": 22.8
+        }
+      }
+    },
+    {
+      "key": "coflow",
+      "method": "CoFlow",
+      "data": "4.1%",
+      "math": 32.29,
+      "general": 41.42,
+      "medical": 60.9,
+      "code": 39.09,
+      "avg": 43.43,
+      "conflict": 0.1431,
+      "coherence": 0.6103,
+      "rotation": 0.2568,
+      "tasks": {
+        "math": {
+          "aime24": 13.33,
+          "amc23": 32.5,
+          "math500": 72.8,
+          "minerva": 20.0,
+          "olympiadbench": 22.8
+        },
+        "general": {
+          "alpacaeval_wr": 41.17,
+          "arena_wr": 41.67
+        },
+        "medical": {
+          "medmcqa": 59.4,
+          "medqa": 62.4
+        },
+        "code": {
+          "humaneval": 55.12,
+          "multiple": 23.05
+        }
+      }
+    }
+  ],
+  "math_ablations": [
+    {
+      "key": "coflow",
+      "variant": "CoFlow (Full)",
+      "math_avg": 32.29,
+      "delta_vs_coflow": 0.0,
+      "tasks": {
+        "aime24": 13.33,
+        "amc23": 32.5,
+        "math500": 72.8,
+        "minerva": 20.0,
+        "olympiadbench": 22.8
+      },
+      "conflict": 0.0563,
+      "coherence": 0.7135,
+      "rotation": 0.3365,
+      "diversity": 0.0493,
+      "loss_variance": 0.00345,
+      "step_oscillation_var": 0.00631
+    },
+    {
+      "key": "ablation_no_medoid",
+      "variant": "w/o Flow Medoids",
+      "math_avg": 31.19,
+      "delta_vs_coflow": -1.1,
+      "tasks": {
+        "aime24": 16.67,
+        "amc23": 42.5,
+        "math500": 65.6,
+        "minerva": 12.8,
+        "olympiadbench": 18.4
+      },
+      "conflict": 0.0576,
+      "coherence": 0.6166,
+      "rotation": 0.4224,
+      "diversity": 0.0575,
+      "loss_variance": 0.00327,
+      "step_oscillation_var": 0.00244
+    },
+    {
+      "key": "ablation_no_cone",
+      "variant": "w/o Cone-Compatible Selection",
+      "math_avg": 30.42,
+      "delta_vs_coflow": -1.87,
+      "tasks": {
+        "aime24": 10.0,
+        "amc23": 42.5,
+        "math500": 66.0,
+        "minerva": 10.8,
+        "olympiadbench": 22.8
+      },
+      "conflict": 0.4923,
+      "coherence": 0.2489,
+      "rotation": 0.692,
+      "diversity": 0.0569,
+      "loss_variance": 0.00057,
+      "step_oscillation_var": 0.00081
+    },
+    {
+      "key": "ablation_no_schedule",
+      "variant": "w/o Smooth Scheduling",
+      "math_avg": 29.56,
+      "delta_vs_coflow": -2.73,
+      "tasks": {
+        "aime24": 10.0,
+        "amc23": 35.0,
+        "math500": 65.2,
+        "minerva": 12.4,
+        "olympiadbench": 25.2
+      },
+      "conflict": 0.0541,
+      "coherence": 0.699,
+      "rotation": 0.8882,
+      "diversity": 0.0642,
+      "loss_variance": 0.00738,
+      "step_oscillation_var": 0.01799
+    },
+    {
+      "key": "ablation_no_band",
+      "variant": "w/o Learnable-Band Filter",
+      "math_avg": 28.82,
+      "delta_vs_coflow": -3.47,
+      "tasks": {
+        "aime24": 10.0,
+        "amc23": 32.5,
+        "math500": 61.2,
+        "minerva": 14.4,
+        "olympiadbench": 26.0
+      },
+      "conflict": 0.03,
+      "coherence": 0.6943,
+      "rotation": 0.3841,
+      "diversity": 0.0647,
+      "loss_variance": 0.02681,
+      "step_oscillation_var": 0.0159
+    },
+    {
+      "key": "ablation_no_spectral",
+      "variant": "w/o Spectral Denoising",
+      "math_avg": 28.23,
+      "delta_vs_coflow": -4.06,
+      "tasks": {
+        "aime24": 3.33,
+        "amc23": 35.0,
+        "math500": 63.2,
+        "minerva": 13.2,
+        "olympiadbench": 26.4
+      },
+      "conflict": 0.1841,
+      "coherence": 0.5773,
+      "rotation": 0.4513,
+      "diversity": 0.0616,
+      "loss_variance": 0.00433,
+      "step_oscillation_var": 0.00342
+    },
+    {
+      "key": "ablation_no_denoise_stabilize",
+      "variant": "w/o Denoising & Stabilization",
+      "math_avg": 27.03,
+      "delta_vs_coflow": -5.26,
+      "tasks": {
+        "aime24": 3.33,
+        "amc23": 35.0,
+        "math500": 62.0,
+        "minerva": 12.0,
+        "olympiadbench": 22.8
+      },
+      "conflict": 0.2132,
+      "coherence": 0.4439,
+      "rotation": 0.4902,
+      "diversity": 0.0614,
+      "loss_variance": 0.00671,
+      "step_oscillation_var": 0.0045
+    }
+  ],
+  "scale_14b": {
+    "backbone": "Qwen2.5-14B",
+    "protocol": "Uniform epochs=2, lr=2.5e-5, zero external API",
+    "methods": {
+      "base": {
+        "label": "Base 14B",
+        "data": "0%",
+        "math_avg": 31.87,
+        "tasks": {
+          "aime24": 3.33,
+          "amc23": 40.0,
+          "math500": 72.0,
+          "minerva": 23.5,
+          "olympiadbench": 20.5
+        }
+      },
+      "random": {
+        "label": "Random Sampling",
+        "data": "10.0%",
+        "math_avg": 28.8,
+        "tasks": {
+          "aime24": 10.0,
+          "amc23": 32.5,
+          "math500": 68.0,
+          "minerva": 13.5,
+          "olympiadbench": 20.0
+        }
+      },
+      "instructdiff": {
+        "label": "InstructDiff",
+        "data": "10.0%",
+        "math_avg": 33.3,
+        "tasks": {
+          "aime24": 10.0,
+          "amc23": 50.0,
+          "math500": 66.0,
+          "minerva": 16.5,
+          "olympiadbench": 24.0
+        }
+      },
+      "coflow": {
+        "label": "CoFlow",
+        "data": "4.1%",
+        "math_avg": 33.97,
+        "tasks": {
+          "aime24": 3.33,
+          "amc23": 50.0,
+          "math500": 73.5,
+          "minerva": 20.5,
+          "olympiadbench": 22.5
+        }
+      }
+    }
+  },
+  "coflow_plus_extension": {
+    "description": "Controlled equal-budget extension applying DeepSeek-V4.1-Flash selective refinement only to the 4.1% selected subset (95.9% API cost reduction vs full-pool refinement).",
+    "random_4p1_refined": {
+      "method": "Random (4.1%) + Selective Refinement (Control)",
+      "data": "4.1%",
+      "general": 80.09,
+      "general_alpacaeval_wr": 86.5,
+      "general_arena_wr": 73.67,
+      "code": 43.48,
+      "code_humaneval": 62.68,
+      "code_multiple": 24.27,
+      "medical": 61.05
+    },
+    "coflow_plus": {
+      "method": "CoFlow+ (CoFlow 4.1% + Selective Refinement)",
+      "data": "4.1%",
+      "general": 81.09,
+      "general_alpacaeval_wr": 83.17,
+      "general_arena_wr": 79.0,
+      "code": 43.66,
+      "code_humaneval": 63.41,
+      "code_multiple": 23.9,
+      "medical": 60.7,
+      "medical_tasks": {
+        "medmcqa": 59.3,
+        "medqa": 62.1
+      },
+      "math": 30.34,
+      "math_tasks": {
+        "aime24": 10.0,
+        "amc23": 42.5,
+        "math500": 65.6,
+        "minerva": 11.6,
+        "olympiadbench": 22.0
+      }
+    }
+  },
+  "fig1_gradient_geometry": {
+    "compatible": {
+      "n": 128,
+      "mean_cos_ref_b": 0.3313,
+      "opposing_ref_b": 0,
+      "within_conflict": 0.062
+    },
+    "high_score": {
+      "n": 128,
+      "mean_cos_ref_b": 0.0655,
+      "opposing_ref_b": 48,
+      "within_conflict": 0.4561
+    },
+    "conflicting": {
+      "n": 118,
+      "mean_cos_ref_b": -0.0948,
+      "opposing_ref_b": 107,
+      "within_conflict": 0.3242
+    }
+  }
+}

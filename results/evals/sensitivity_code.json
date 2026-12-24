@@ -1,0 +1,239 @@
+{
+  "domain": "code",
+  "pool_size": 10000,
+  "selection_ratio": [
+    {
+      "ratio_pct": 1.0,
+      "selected": 100,
+      "conflict": 0.125,
+      "coherence": 0.6108,
+      "rotation": 0.6734,
+      "diversity": 0.0499
+    },
+    {
+      "ratio_pct": 2.0,
+      "selected": 200,
+      "conflict": 0.0396,
+      "coherence": 0.6562,
+      "rotation": 0.5532,
+      "diversity": 0.0514
+    },
+    {
+      "ratio_pct": 4.1,
+      "selected": 410,
+      "conflict": 0.0084,
+      "coherence": 0.6536,
+      "rotation": 0.3428,
+      "diversity": 0.0505
+    },
+    {
+      "ratio_pct": 10.0,
+      "selected": 1000,
+      "conflict": 0.012,
+      "coherence": 0.6297,
+      "rotation": 0.2103,
+      "diversity": 0.0499
+    },
+    {
+      "ratio_pct": 20.0,
+      "selected": 2000,
+      "conflict": 0.0212,
+      "coherence": 0.6032,
+      "rotation": 0.1568,
+      "diversity": 0.0499
+    }
+  ],
+  "sketch_dim": [
+    {
+      "r": 128,
+      "storage_mb": 5.1,
+      "conflict": 0.0502,
+      "coherence": 0.529,
+      "rotation": 0.4522,
+      "diversity": 0.049
+    },
+    {
+      "r": 256,
+      "storage_mb": 10.2,
+      "conflict": 0.0249,
+      "coherence": 0.5913,
+      "rotation": 0.4077,
+      "diversity": 0.0494
+    },
+    {
+      "r": 512,
+      "storage_mb": 20.5,
+      "conflict": 0.0306,
+      "coherence": 0.6029,
+      "rotation": 0.3977,
+      "diversity": 0.0501
+    },
+    {
+      "r": 1024,
+      "storage_mb": 41.0,
+      "conflict": 0.0087,
+      "coherence": 0.6476,
+      "rotation": 0.3426,
+      "diversity": 0.051
+    }
+  ],
+  "rho_band": [
+    {
+      "rho": 0.0,
+      "retained": 10000,
+      "conflict": 0.0136,
+      "coherence": 0.6687,
+      "diversity": 0.0576
+    },
+    {
+      "rho": 0.05,
+      "retained": 9000,
+      "conflict": 0.0104,
+      "coherence": 0.6532,
+      "diversity": 0.0523
+    },
+    {
+      "rho": 0.1,
+      "retained": 8000,
+      "conflict": 0.0084,
+      "coherence": 0.6536,
+      "diversity": 0.0505
+    },
+    {
+      "rho": 0.2,
+      "retained": 6000,
+      "conflict": 0.026,
+      "coherence": 0.6242,
+      "diversity": 0.0471
+    },
+    {
+      "rho": 0.3,
+      "retained": 4000,
+      "conflict": 0.0322,
+      "coherence": 0.6084,
+      "diversity": 0.0489
+    }
+  ],
+  "cone_count": [
+    {
+      "target_cones": 6,
+      "n_cones": 14,
+      "tau_used": 0.096,
+      "conflict": 0.0084,
+      "coherence": 0.6536,
+      "diversity": 0.0505
+    },
+    {
+      "target_cones": 10,
+      "n_cones": 14,
+      "tau_used": 0.096,
+      "conflict": 0.0084,
+      "coherence": 0.6536,
+      "diversity": 0.0505
+    },
+    {
+      "target_cones": 14,
+      "n_cones": 14,
+      "tau_used": 0.096,
+      "conflict": 0.0084,
+      "coherence": 0.6536,
+      "diversity": 0.0505
+    },
+    {
+      "target_cones": 20,
+      "n_cones": 22,
+      "tau_used": 0.158,
+      "conflict": 0.0206,
+      "coherence": 0.6627,
+      "diversity": 0.0505
+    },
+    {
+      "target_cones": 28,
+      "n_cones": 35,
+      "tau_used": 0.217,
+      "conflict": 0.0382,
+      "coherence": 0.6659,
+      "diversity": 0.0523
+    }
+  ],
+  "rotation_lambda": [
+    {
+      "lambda": 0.25,
+      "rotation": 0.3428,
+      "segments": 14,
+      "conflict": 0.0084
+    },
+    {
+      "lambda": 0.3,
+      "rotation": 0.3428,
+      "segments": 13,
+      "conflict": 0.0084
+    },
+    {
+      "lambda": 0.4,
+      "rotation": 0.3428,
+      "segments": 10,
+      "conflict": 0.0084
+    },
+    {
+      "lambda": 0.5,
+      "rotation": 0.3428,
+      "segments": 9,
+      "conflict": 0.0084
+    },
+    {
+      "lambda": 0.65,
+      "rotation": 0.3428,
+      "segments": 5,
+      "conflict": 0.0084
+    },
+    {
+      "lambda": 2.0,
+      "rotation": 0.3242,
+      "segments": 1,
+      "conflict": 0.0084
+    }
+  ],
+  "sample_decisions": [
+    {
+      "tag": "S1",
+      "idx": 293,
+      "nll": 0.3,
+      "alignment": 0.78,
+      "decision": "selected (medoid rank 1)",
+      "snippet": "Write a Python function called `time_it` that takes a function `func` as an argument and returns a decorator t"
+    },
+    {
+      "tag": "S2",
+      "idx": 990,
+      "nll": 0.3,
+      "alignment": 0.75,
+      "decision": "selected (medoid rank 2)",
+      "snippet": "Write a function that sets up logging for a Python script. The function should take arguments for the log leve"
+    },
+    {
+      "tag": "S3",
+      "idx": 2706,
+      "nll": 0.31,
+      "alignment": 0.68,
+      "decision": "selected (medoid rank 3)",
+      "snippet": "Write a Python function that takes a Unicode string and returns a dictionary containing the frequency of each "
+    },
+    {
+      "tag": "R1",
+      "idx": 2065,
+      "nll": 1.27,
+      "alignment": 0.39,
+      "decision": "removed by band (above q0.9)",
+      "snippet": "Implement a function in Python to reverse an array of integers. Perform the reversal using list slicing.  Your"
+    },
+    {
+      "tag": "R2",
+      "idx": 5709,
+      "nll": 0.03,
+      "alignment": 0.84,
+      "decision": "removed by band (below q0.1)",
+      "snippet": "Write a Python function `set_parameters` that takes two arguments: `param_dict`, a dictionary of parameters, a"
+    }
+  ]
+}

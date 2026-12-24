@@ -1,0 +1,239 @@
+{
+  "domain": "math",
+  "pool_size": 10000,
+  "selection_ratio": [
+    {
+      "ratio_pct": 1.0,
+      "selected": 100,
+      "conflict": 0.2022,
+      "coherence": 0.6004,
+      "rotation": 0.3993,
+      "diversity": 0.0516
+    },
+    {
+      "ratio_pct": 2.0,
+      "selected": 200,
+      "conflict": 0.0854,
+      "coherence": 0.6835,
+      "rotation": 0.3973,
+      "diversity": 0.0487
+    },
+    {
+      "ratio_pct": 4.1,
+      "selected": 410,
+      "conflict": 0.0563,
+      "coherence": 0.7135,
+      "rotation": 0.3365,
+      "diversity": 0.0493
+    },
+    {
+      "ratio_pct": 10.0,
+      "selected": 1000,
+      "conflict": 0.0199,
+      "coherence": 0.7047,
+      "rotation": 0.2521,
+      "diversity": 0.0491
+    },
+    {
+      "ratio_pct": 20.0,
+      "selected": 2000,
+      "conflict": 0.0121,
+      "coherence": 0.692,
+      "rotation": 0.1438,
+      "diversity": 0.0496
+    }
+  ],
+  "sketch_dim": [
+    {
+      "r": 128,
+      "storage_mb": 5.1,
+      "conflict": 0.0343,
+      "coherence": 0.5908,
+      "rotation": 0.3957,
+      "diversity": 0.0428
+    },
+    {
+      "r": 256,
+      "storage_mb": 10.2,
+      "conflict": 0.0468,
+      "coherence": 0.6179,
+      "rotation": 0.3902,
+      "diversity": 0.0437
+    },
+    {
+      "r": 512,
+      "storage_mb": 20.5,
+      "conflict": 0.0279,
+      "coherence": 0.6811,
+      "rotation": 0.34,
+      "diversity": 0.0443
+    },
+    {
+      "r": 1024,
+      "storage_mb": 41.0,
+      "conflict": 0.0259,
+      "coherence": 0.7101,
+      "rotation": 0.368,
+      "diversity": 0.0479
+    }
+  ],
+  "rho_band": [
+    {
+      "rho": 0.0,
+      "retained": 10000,
+      "conflict": 0.0092,
+      "coherence": 0.7379,
+      "diversity": 0.0486
+    },
+    {
+      "rho": 0.05,
+      "retained": 9000,
+      "conflict": 0.0473,
+      "coherence": 0.7191,
+      "diversity": 0.0469
+    },
+    {
+      "rho": 0.1,
+      "retained": 8000,
+      "conflict": 0.0563,
+      "coherence": 0.7135,
+      "diversity": 0.0493
+    },
+    {
+      "rho": 0.2,
+      "retained": 6000,
+      "conflict": 0.0304,
+      "coherence": 0.7172,
+      "diversity": 0.0474
+    },
+    {
+      "rho": 0.3,
+      "retained": 4000,
+      "conflict": 0.0288,
+      "coherence": 0.6906,
+      "diversity": 0.0459
+    }
+  ],
+  "cone_count": [
+    {
+      "target_cones": 6,
+      "n_cones": 29,
+      "tau_used": 0.207,
+      "conflict": 0.0563,
+      "coherence": 0.7135,
+      "diversity": 0.0493
+    },
+    {
+      "target_cones": 10,
+      "n_cones": 29,
+      "tau_used": 0.207,
+      "conflict": 0.0563,
+      "coherence": 0.7135,
+      "diversity": 0.0493
+    },
+    {
+      "target_cones": 14,
+      "n_cones": 29,
+      "tau_used": 0.207,
+      "conflict": 0.0563,
+      "coherence": 0.7135,
+      "diversity": 0.0493
+    },
+    {
+      "target_cones": 20,
+      "n_cones": 29,
+      "tau_used": 0.207,
+      "conflict": 0.0563,
+      "coherence": 0.7135,
+      "diversity": 0.0493
+    },
+    {
+      "target_cones": 28,
+      "n_cones": 32,
+      "tau_used": 0.224,
+      "conflict": 0.0294,
+      "coherence": 0.7186,
+      "diversity": 0.0481
+    }
+  ],
+  "rotation_lambda": [
+    {
+      "lambda": 0.25,
+      "rotation": 0.3365,
+      "segments": 19,
+      "conflict": 0.0563
+    },
+    {
+      "lambda": 0.3,
+      "rotation": 0.3365,
+      "segments": 15,
+      "conflict": 0.0563
+    },
+    {
+      "lambda": 0.4,
+      "rotation": 0.3365,
+      "segments": 11,
+      "conflict": 0.0563
+    },
+    {
+      "lambda": 0.5,
+      "rotation": 0.3365,
+      "segments": 10,
+      "conflict": 0.0563
+    },
+    {
+      "lambda": 0.65,
+      "rotation": 0.3345,
+      "segments": 6,
+      "conflict": 0.0563
+    },
+    {
+      "lambda": 2.0,
+      "rotation": 0.3231,
+      "segments": 1,
+      "conflict": 0.0563
+    }
+  ],
+  "sample_decisions": [
+    {
+      "tag": "S1",
+      "idx": 3963,
+      "nll": 0.24,
+      "alignment": 0.78,
+      "decision": "selected (medoid rank 1)",
+      "snippet": "Write the equation of the plane passing through point \\( A \\) and perpendicular to vector \\( \\overrightarrow{B"
+    },
+    {
+      "tag": "S2",
+      "idx": 8661,
+      "nll": 0.24,
+      "alignment": 0.79,
+      "decision": "selected (medoid rank 2)",
+      "snippet": "In an arithmetic progression with 12 terms, the sum of the terms is 354. The ratio of the sum of the terms wit"
+    },
+    {
+      "tag": "S3",
+      "idx": 9710,
+      "nll": 0.24,
+      "alignment": 0.74,
+      "decision": "selected (medoid rank 3)",
+      "snippet": "Given quadratic trinomials \\( f_{1}(x), f_{2}(x), \\ldots, f_{100}(x) \\) with equal coefficients for \\( x^{2} \\"
+    },
+    {
+      "tag": "R1",
+      "idx": 4101,
+      "nll": 2.39,
+      "alignment": 0.79,
+      "decision": "removed by band (above q0.9)",
+      "snippet": "In the following two equations, different letters represent different digits, and the same letters represent t"
+    },
+    {
+      "tag": "R2",
+      "idx": 2211,
+      "nll": 0.06,
+      "alignment": 0.61,
+      "decision": "removed by band (below q0.1)",
+      "snippet": "Do integers  $a, b$  exist such that  $a^{2006} + b^{2006} + 1$  is divisible by  $2006^2$ ?"
+    }
+  ]
+}

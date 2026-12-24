@@ -1,0 +1,17 @@
+[Unit]
+Description=CoFlow Data Selection and Evaluation Worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/coflow
+EnvironmentFile=/opt/coflow/.env
+ExecStart=/opt/coflow/.venv/bin/python -m http.server 8080 --directory /opt/coflow/results
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

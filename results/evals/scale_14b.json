@@ -1,0 +1,54 @@
+{
+  "backbone": "Qwen2.5-14B",
+  "protocol": "Uniform epochs=2, lr=2.5e-5, zero external API",
+  "methods": {
+    "base": {
+      "label": "Base 14B",
+      "data": "0%",
+      "math_avg": 31.87,
+      "tasks": {
+        "aime24": 3.33,
+        "amc23": 40.0,
+        "math500": 72.0,
+        "minerva": 23.5,
+        "olympiadbench": 20.5
+      }
+    },
+    "random": {
+      "label": "Random Sampling",
+      "data": "10.0%",
+      "math_avg": 28.8,
+      "tasks": {
+        "aime24": 10.0,
+        "amc23": 32.5,
+        "math500": 68.0,
+        "minerva": 13.5,
+        "olympiadbench": 20.0
+      }
+    },
+    "instructdiff": {
+      "label": "InstructDiff",
+      "data": "10.0%",
+      "math_avg": 33.3,
+      "tasks": {
+        "aime24": 10.0,
+        "amc23": 50.0,
+        "math500": 66.0,
+        "minerva": 16.5,
+        "olympiadbench": 24.0
+      }
+    },
+    "coflow": {
+      "label": "CoFlow",
+      "data": "4.1%",
+      "math_avg": 33.97,
+      "tasks": {
+        "aime24": 3.33,
+        "amc23": 50.0,
+        "math500": 73.5,
+        "minerva": 20.5,
+        "olympiadbench": 22.5
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+method: coflow
+seed: 13
+probing:
+  rho: 0.10
+  sketch_dim: 1024
+  subspace_dim: 48
+  probe_layers: 6
+  lora_rank: 16
+  warmup_ratio: 0.02
+  warmup_epochs: 2
+  warmup_lr: 2.0e-4
+  max_length: 1536
+selection:
+  ratio: 0.041
+  rho: 0.10
+  tau: 0.10
+  lam: 0.40
+  target_cones: 14
+  batch_size: 16
+training:
+  finetune_mode: lora
+  loss_mode: kl_anchored
+  epochs: 3
+  lr: 1.0e-4
+  lora_rank: 32
+  lora_alpha: 64.0
+  kl_weight: 0.05
+  dynamic_gamma: 0.30
+  max_length: 1536
+  micro_tokens: 2048
